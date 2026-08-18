@@ -1,0 +1,32 @@
+body{
+    background-color: violet;
+}
+h1{
+    background-color: azure;
+    color: red;
+}
+p{
+    background-color: yellow;
+    color: orange;
+}
+img{
+    width: 100px;
+    height: 70px;
+}
+.arriba{
+    background-color:red;
+    color: yellow;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+.medio{
+    background-color: yellow;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
+.abajo{
+    background-color: green;
+    color: yellow;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
